@@ -127,7 +127,7 @@ I'm **Shourya Maheshwari**, a first-year B.Tech CSE student at **Invertis Univer
 
 ## 📈 Contribution Activity
 
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=shouryaguptaaaa&bg_color=ffffff&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity" /></div>
+<div align="center"><img src="https://ghchart.rshah.org/EF93C4/shouryaguptaaaa" alt="Shourya's GitHub Contribution Graph" width="100%" /></div>
 ---
 
 ## 🤝 Connect With Me
