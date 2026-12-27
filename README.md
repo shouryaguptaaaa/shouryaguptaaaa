@@ -113,7 +113,7 @@ I'm **Shourya Maheshwari**, a first-year B.Tech CSE student at **Invertis Univer
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=shouryaguptaaaa&theme=flat&no-frame=true&no-bg=true&margin-w=8&title=MultiLanguage,Repositories,Commits,PullRequest,Stars,Followers" width="100%" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy-liard-delta.vercel.app/?username=shouryaguptaaaa&theme=flat&no-frame=true&no-bg=true&column=6&margin-w=8" width="100%" alt="GitHub Trophies" />
 
 </div>
 
