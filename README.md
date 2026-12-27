@@ -89,19 +89,22 @@ I'm **Shourya Maheshwari**, a first-year B.Tech CSE student at **Invertis Univer
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shouryaguptaaaa&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=EF93C4&text_color=777777&bg_color=FFFFFF" alt="GitHub Statistics" />
+<img height="165" src="./profile/stats.svg" alt="GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shouryaguptaaaa&layout=compact&hide_border=true&title_color=EF93C4&text_color=777777&bg_color=FFFFFF" alt="Most Used Languages" />
+<img height="165" src="./profile/top-langs.svg" alt="Most Used Languages" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=shouryaguptaaaa&theme=default&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=777777&dates=999999&background=FFFFFF" alt="GitHub Streak Stats" />
 
 </div>
+
+
 
 ---
 
