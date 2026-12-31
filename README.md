@@ -86,7 +86,7 @@ A digital shop management and billing application for shopkeepers.
 <img src="https://img.shields.io/badge/Instagram-Follow-57606A?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a><a href="https://x.com/shourya_2490">
 <img src="https://img.shields.io/badge/X-Follow-24292F?style=for-the-badge&logo=x&logoColor=white"/>
-</a><a href="mailto:shouryamaheshwari14@gmail.com">
+</a><a href="mailto:work.shourya.maheshwari@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-0969DA?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a><a href="https://shourya-online.vercel.app/">
 <img src="https://img.shields.io/badge/Personal_Space-Visit-57606A?style=for-the-badge&logo=vercel&logoColor=white"/>
