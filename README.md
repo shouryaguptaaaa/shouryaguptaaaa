@@ -108,15 +108,7 @@ A digital shop management and billing application for shopkeepers.
 
 ---
 
-## 📈 Contribution Activity
 
-<div align="center">
-
-<img src="https://ghchart.rshah.org/0969DA/admirablehuman" width="100%" alt="GitHub Contributions"/>
-
-</div>
-
----
 
 ## 📈 Contribution Activity
 
