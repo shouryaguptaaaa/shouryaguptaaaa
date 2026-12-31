@@ -92,13 +92,7 @@ A digital shop management and billing application for shopkeepers.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=admirablehuman&show_icons=true&hide_border=true&title_color=24292F&icon_color=0969DA&text_color=57606A&bg_color=FFFFFF" alt="GitHub Statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=admirablehuman&layout=compact&hide_border=true&title_color=24292F&text_color=57606A&bg_color=FFFFFF" alt="Most Used Languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=admirablehuman&theme=default&hide_border=true&ring=57606A&fire=0969DA&currStreakLabel=24292F&sideLabels=57606A&dates=777777&background=FFFFFF" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=admirablehuman&theme=default&hide_border=true&background=FFFFFF&ring=24292F&fire=0969DA&currStreakLabel=24292F&sideLabels=57606A&dates=777777" width="90%" alt="GitHub Streak"/>
 
 </div>
 
@@ -114,11 +108,11 @@ A digital shop management and billing application for shopkeepers.
 
 ---
 
-## 🌐 3D Contribution Graph
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph"/>
+<img src="https://ghchart.rshah.org/0969DA/admirablehuman" width="100%" alt="GitHub Contributions"/>
 
 </div>
 
