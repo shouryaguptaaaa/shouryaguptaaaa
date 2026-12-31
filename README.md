@@ -152,7 +152,7 @@ A digital shop management and billing application for shopkeepers.
 
 ### Thanks for visiting my profile! 👋
 
-**Learning today. Building tomorrow.**
+** Chai Pine Chaloge **
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24292F,50:57606A,100:0969DA&height=120&section=footer" width="100%" alt="Footer"/>
 
